@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzashop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Прелоадер -->
+  <div class="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">pizzashop</div>
+    <nav class="nav">
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#events">Events</a>
+      <a href="#about">About us</a>
+    </nav>
+    <div class="header-right">
+      <button class="login-btn">Log in</button>
+      <div class="cart-icon">🛒</div>
+    </div>
+  </header>
+
+  <!-- Home -->
+  <section class="home" id="home">
+    <div class="home-text">
+      <h1>The Fastest <br>Pizza⚡Delivery <br></h1>
+      <p>
+  We will deliver juicy pizza for your family in 30 minutes, if the courier is late –
+  <span class="highlight">pizza is free!</span>
+      </p>
+      <div class="buttons">
+        <button class="btn order">To order</button>
+        <button class="btn menu">Pizza-Menu</button>
+      </div>
+    </div>
+    <div class="home-img">
+      <img src="pizza.png" alt="pizza">
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="menu" id="menu"> 
+    <h2 class="section-title">Menu</h2>
+    <div class="categories">
+      <button class="cat active" id="all">Show All</button> 
+      <button class="cat" id="meat">Meat</button>
+      <button class="cat" id="veg">Vegetarian</button>
+      <button class="cat" id="sea">Sea products</button>
+      <button class="cat">Mushroom</button>
+    </div>
+
+    <div class="menu-grid">
+      <div class="pizza-card">
+        <img src="Pizza 4.png" alt="Italian">
+        <h3>Italian</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">8,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="Venecia.png" alt="Venecia">
+        <h3>Venecia</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">7,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="Meat.png"Meat">
+        <h3>Meat</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">9,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="Cheese.png" alt="Cheese">
+        <h3>Cheese</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">8,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Most Popular Pizza -->
+  <section class="popular">
+    <h2 class="section-title">Most Popular Pizza</h2>
+    
+    <div class="menu-grid">
+      <div class="pizza-card">
+        <img src="Argentina.png" alt="Argentina">
+        <h3>Argentina</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">7,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="Gribnaya.png" alt="Gribnaya">
+        <h3>Gribnaya</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">6,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="Tomato.png" alt="Tomato">
+        <h3>Tomato</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">7,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+
+      <div class="pizza-card">
+        <img src="pizza 10.png" alt="Italian x2">
+        <h3>Italian x2</h3>
+        <p>Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...</p>
+        <div class="price">8,35 $</div>
+        <button class="btn small">Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Events -->
+<section class="events" id="events">
+  <div class="events-container">
+    <!-- Левая часть — картинки -->
+    <div class="events-gallery">
+      <!-- Первая строка -->
+      <div class="row">
+        <div class="event-item cooking">
+          <img src="Rectangle 10.png" alt="How We Cooking">
+          <div class="event-text">
+            <h3>HOW WE COOKING</h3>
+            <button>More</button>
+          </div>
+        </div>
+        <div class="event-item blog">
+          <img src="Rectangle 4.png" alt="Our Blog">
+          <div class="event-text" id="kitchen">
+            <h3>OUR BLOG</h3>
+            <button>More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Вторая строка -->
+      <div class="row">
+        <div class="event-item pizza">
+          <img src="pizza 12.png" alt="Two Pizza for 1 Price">
+          <div class="event-text" id="2 pizza">
+            <h3>TWO PIZZA FOR 1 PRICE</h3>
+            <button>More</button>
+          </div>
+        </div>
+        <div class="event-item tour">
+          <img src="Rectangle 9.png" alt="Kitchen Tour">
+          <div class="event-text" id="kitchen">
+            <h3>KITCHEN TOUR</h3>
+            <button>More</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Третья строка -->
+      <div class="row">
+        <div class="event-item coffee">
+          <img src="Rectangle 14.jpg" alt="Free Coffee for 3 Pizza">
+          <div class="event-text" id="3 coffee">
+            <h3>FREE COFFEE FOR 3 PIZZA</h3>
+            <button>More</button>
+          </div>
+        </div>
+        <div class="event-item instagram">
+          <img src="Rectangle 11.png" alt="Our Instagram">
+          <div class="event-text">
+            <h3>OUR INSTAGRAM</h3>
+            <button>More</button>
+          </div>
+        </div>
+        <div class="event-item choose">
+          <img src="Rectangle 12.png" alt="Where Are You Choose Us?">
+          <div class="event-text">
+            <h3>WHERE ARE YOU CHOOSE US?</h3>
+            <button>More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Правая часть — текст -->
+    <div class="events-info">
+      <h2>EVENTS</h2>
+      <div class="p-info"></div>
+      <p>
+        There are regular events in our pizzeria that allow you to eat delicious pizza for a lower price.  
+        Don’t miss our promotions and special offers!
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- About us -->
+  <section class="about" id="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>About us</h2>
+      <p>
+        In just a couple of years, we have opened 6 outlets in different cities: 
+        Kazan, Chelyabinsk, Ufa, Samara, Izhevsk, and in the future we plan to 
+        develop the network in other major cities of Russia.
+      </p>
+
+      <div class="about-big-photo">
+        <img src="Group 60 (2).png" alt="Mini pizza 1">
+      </div>
+
+      <p class="about-subtext">
+        The kitchen of each point is at least 400–500 sq. meters, hundreds of employees,
+        smoothly performing work in order to receive / prepare / form / deliver customer
+        orders on time.
+      </p>
+      <!-- achievements: вставить внутрь секции About, после текста -->
+<div class="achievements">
+  <div class="achievement">
+    <span class="counter" data-target="2500">0</span>
+    <p>Happy Customers</p>
+  </div>
+  <div class="achievement">
+    <span class="counter" data-target="850">0</span>
+    <p>Pizzas Sold</p>
+  </div>
+  <div class="achievement">
+    <span class="counter" data-target="35">0</span>
+    <p>Professional Chefs</p>
+  </div>
+</div>
+    </div>
+
+    <div class="about-image">
+      <img src="Pizza 14.png" alt="Big pizza">
+      <img src="" class="fries" alt="">
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h2 class="footer-logo">pizzashop</h2>
+      <p class="footer-phone">+7 (937) 333–55–33</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Home</h3>
+      <ul>
+        <li><a href="#order">To Order</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#menu">Menu</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Events</h3>
+      <ul>
+        <li><a href="#2 pizza">Free Coffee for 3 Pizza</a></li>
+        <li><a href="#2 pizza">2 Pizza for 1 Price</a></li>
+        <li><a href="#kitchen">Kitchen Tour</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="#all">Show All</a></li>
+        <li><a href="#sea">Seaproducts</a></li>
+        <li><a href="#veg">Vegan</a></li>
+        <li><a href="#meat">Meat</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>About Us</h3>
+      <ul>
+        <li><a href="#">Our History</a></li>
+        <li><a href="#">Why We?</a></li>
+      </ul>
+    </div>
+  </div>
+
+    <div class="footer-bottom">
+    <div class="socials">
+      <img src="Instagram (1).png" alt="instagram">
+      <img src="Twitter (1).png" alt="twitter">
+      <img src="Facebook (1).png" alt="facebook"> 
+    </div>
+  </div>
+</footer>
+
+<!-- Подключение JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
